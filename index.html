@@ -20,8 +20,12 @@
   <link rel="stylesheet" href="css/style.css"/>
   <style>
     /* Local Logistics Team: names only, no avatars */
-    .team-names { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 10px; }
-    .team-names li { padding: 7px 16px; border-radius: 20px; background: var(--bg); border: 1px solid var(--border); font-size: .9rem; font-weight: 600; color: var(--text-mid); }
+    .team-names { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 10px; }
+    .team-names li { display: flex; align-items: center; justify-content: center; text-align: center; padding: 9px 12px; border-radius: 12px; background: var(--bg); border: 1px solid var(--border); font-size: .9rem; font-weight: 600; color: var(--text-mid); line-height: 1.3; }
+    @media (max-width: 600px) {
+      .team-names { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      .team-names li { padding: 9px 8px; font-size: .84rem; }
+    }
   </style>
 </head>
 <body>
