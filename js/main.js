@@ -11,6 +11,7 @@
     submission: new Date('2026-08-15T23:59:00-12:00'), // 11:59 PM UTC−12h (Anywhere on Earth)
     earlybird:  new Date('2026-11-20T23:59:00+08:00'), // 11:59 PM Taipei time (UTC+8), per registration site
     conference: new Date('2026-12-10T09:00:00+08:00'), // 9 AM Taipei time (UTC+8)
+    conferenceEnd: new Date('2026-12-12T23:59:59+08:00'), // end of the last day, Taipei time
   };
 
   let activeCd = 'conference';  // Early Bird (Nov 20) has closed
@@ -75,7 +76,50 @@
     el.style.strokeDashoffset = CIRC * (1 - progress);
   }
 
+  /* Once the conference has started, swap the rings for a "Happening now" message
+     (and a thank-you after the last day). All times are Taipei time (UTC+8). */
+  const DAY_NAMES = ['Thursday, December 10', 'Friday, December 11', 'Saturday, December 12'];
+  function setLive(on) {
+    const wrap = document.querySelector('.countdown-wrap');
+    const live = document.getElementById('cdLive');
+    if (!live) return;
+    if (wrap) wrap.hidden = on;
+    live.hidden = !on;
+  }
+  function updateLive() {
+    const now = Date.now();
+    const started = now >= DEADLINES.conference.getTime();
+    const ended   = now > DEADLINES.conferenceEnd.getTime();
+    const tag = document.getElementById('cdTag'), head = document.getElementById('cdHeading');
+    const small = document.getElementById('cdConfSmall');
+    if (!started) return false;
+    const title = document.getElementById('cdLiveTitle'), sub = document.getElementById('cdLiveSub');
+    const badge = document.querySelector('.cd-live-badge');
+    if (ended) {
+      if (tag)  tag.textContent = 'Thank You';
+      if (head) head.innerHTML = 'PACLIC 40 <span class="accent">has ended</span>';
+      if (title) title.textContent = 'Thank you for joining PACLIC 40!';
+      if (sub)   sub.textContent = 'We hope you enjoyed Taipei, December 10\u201312, 2026.';
+      if (badge) badge.hidden = true;
+      if (small) small.textContent = 'Dec 10\u201312, 2026';
+    } else {
+      const day = Math.min(3, Math.max(1, new Date(now + 8 * 3600000).getUTCDate() - 9));
+      if (tag)  tag.textContent = 'Taipei \u00b7 December 10\u201312, 2026';
+      if (head) head.innerHTML = 'PACLIC 40 is <span class="accent">happening now</span>';
+      if (title) title.textContent = 'Welcome to PACLIC 40!';
+      if (sub)   sub.textContent = 'Day ' + day + ' of 3 \u00b7 ' + DAY_NAMES[day - 1] + ' \u00b7 Taipei, Taiwan';
+      if (badge) badge.hidden = false;
+      if (small) small.textContent = 'Happening now';
+    }
+    return true;
+  }
+
   function updateCountdown() {
+    if (activeCd === 'conference') {
+      const live = updateLive();
+      setLive(live);
+      if (live) return;
+    }
     const diff = Math.max(0, DEADLINES[activeCd].getTime() - Date.now());
     const totalDays = Math.floor(diff / 86400000);
     const hours = Math.floor((diff % 86400000) / 3600000);

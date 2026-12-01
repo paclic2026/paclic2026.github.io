@@ -1,5 +1,5 @@
 window.PACLIC_PROGRAM = {
- "updated": "November 27, 2026",
+ "updated": "December 2, 2026",
  "days": [
   {
    "id": 1,
@@ -699,18 +699,6 @@ window.PACLIC_PROGRAM = {
          "authors": "Shogo Murakami, Seiji Sugiyama, Tomoyuki Kajiwara, Yuki Arase"
         }
        ]
-      },
-      {
-       "code": "8A",
-       "title": "Representation Learning & Language Models",
-       "room": "B114",
-       "papers": [
-        {
-         "id": "223",
-         "title": "Structured and Natural Language Data in Continued Pre-Training: Towards Understanding Knowledge Representation and Accessibility in Language Models",
-         "authors": "Hia Yamaguchi, Sousuke Hatta, Rikuto Sasaki, Kazuhiro Takeuchi"
-        }
-       ]
       }
      ]
     },
@@ -1123,6 +1111,11 @@ window.PACLIC_PROGRAM = {
          "id": "133",
          "title": "Human Disagreement, Language Model Consensus: Cultural Annotation in German and Luxembourgish Social Media",
          "authors": "Simon Münker, Alistair Plum, Achim Rettinger"
+        },
+        {
+         "id": "223",
+         "title": "Structured and Natural Language Data in Continued Pre-Training: Towards Understanding Knowledge Representation and Accessibility in Language Models",
+         "authors": "Hia Yamaguchi, Sousuke Hatta, Rikuto Sasaki, Kazuhiro Takeuchi"
         }
        ]
       }
