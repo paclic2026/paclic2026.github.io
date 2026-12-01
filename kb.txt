@@ -94,7 +94,8 @@ Program Vice Chair: Okgi Kim, Kyungpook National University, South Korea
 Organizing Committee Co-Chair: Jong-Bok Kim, Kyung Hee University, South Korea
 Organizing Committee Member: Shu-Kai Hsieh, National Taiwan University
 Steering Committee: Chu-Ren Huang (Hong Kong Polytechnic University), Jong-Bok Kim (Kyung Hee University), Yasunari Harada (Waseda University), Rachel Edita O. Roxas (University of the Philippines), Shirley N. Dita (De La Salle University), Nguyen Thi Minh Huyen (Vietnam National University)
-Student Organizing Committee: Tran Cao Bang Trinh, Le Thi Thach Thao (both PhD students, Graduate Institute of Linguistics, National Taiwan University)
+Student Organizing Committee (NTU Student Organizers): Tran Cao Bang Trinh, Le Thi Thach Thao, Min-Peng Kuo (all National Taiwan University)
+Local Logistics Team (NTU student helpers): Jia-Wei Chen, Pei-Ju Ke, Hui-Ting Lin, Lang-Ching Yeh, Rong Huang, Guan-Yu Tseng, Yu-Chieh Wang, Chi-Wei Wang, Lim Chunki, Ian Yu, Tsinggan Lau, Cheng-Hsiang Chang, Waiting Xie, Yvonne Huang
 
 --- SECTION: CONFERENCE PROGRAM | source: https://paclic2026.github.io/program.html ---
 The full program is at https://paclic2026.github.io/program.html. All times are Taipei time (UTC+8). The program page shows the date it was last updated; any changes are announced on the website.
@@ -125,7 +126,7 @@ Day 2 - Friday December 11, 2026:
 - 12:10-13:00 Lunch Break & Poster Setup
 - 13:00-13:50 Poster Session 2: Language Resources, Translation & Applications (Main Corridor (大走廊), 20 posters)
 - 14:00-15:00 Keynote: Kathleen Rastle, talk "Learning Morphemes in the Noisy Landscape of Natural Text" (Main Auditorium)
-- 15:10-16:25 Parallel sessions: Language Resources & Social Computing (Main Auditorium); Dialectology & Regional Varieties (Conference Room 1); Second Language Acquisition (B113-2); Representation Learning & Language Models (B114)
+- 15:10-16:25 Parallel sessions: Language Resources & Social Computing (Main Auditorium); Dialectology & Regional Varieties (Conference Room 1); Second Language Acquisition (B113-2)
 - 16:25-16:40 Coffee Break (Lobby / B2 Registration Desk)
 - 16:40-17:55 Parallel sessions: Educational Linguistics & Technology (Main Auditorium); Corpus Linguistics & Lexicography (Conference Room 1); Semantics & Lexical Processing (B113-2)
 Day 3 - Saturday December 12, 2026:
@@ -141,7 +142,7 @@ Day 3 - Saturday December 12, 2026:
 - 15:30-16:45 Parallel sessions: Misinformation & AI Content Detection (Main Auditorium); Sentiment Analysis & Social Media (Conference Room 1); Information Retrieval & Applied NLP (B113-2)
 - 15:30-16:25 JWLLP 36 Workshop: Poster Session (Main Corridor (大走廊), runs in parallel with PACLIC 40 sessions)
 - 16:50-17:20 PACLIC 40 Closing Ceremony (Main Auditorium)
-On the program page, visitors can also filter papers by session topic using the Topic dropdown. Poster sessions are held in the Main Corridor. Oral sessions are held in the Main Auditorium, Conference Room 1 and B113-2 (plus B114 for one session on Day 2). Papers in the program have been confirmed; withdrawn papers are not listed.
+On the program page, visitors can also filter papers by session topic using the Topic dropdown. Poster sessions are held in the Main Corridor. Oral sessions are held in the Main Auditorium, Conference Room 1 and B113-2. Papers in the program have been confirmed; withdrawn papers are not listed.
 
 --- SECTION: REGISTRATION | source: https://registration.linguistics.ntu.edu.tw (official registration system; summary at https://paclic2026.github.io/registration.html) ---
 IMPORTANT FOR ANSWERS: Registration rules, fees and policies below are copied from the official registration system but MAY CHANGE. When answering registration questions, give the information below, then always add that the official registration system (https://registration.linguistics.ntu.edu.tw) is the authoritative source and users should check it for the latest details. For anything not covered here (e.g. special cases, invoices, payment problems, exceptions), do not guess: direct users to the registration system and its email contact button, or paclic2026@gmail.com.
