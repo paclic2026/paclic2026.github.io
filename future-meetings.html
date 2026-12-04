@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Future Meetings | PACLIC 40 — Taipei, Taiwan, December 10–12, 2026</title>
+  <meta name="description" content="Open call for proposals to host PACLIC in 2027 and 2028. Submit a proposal for a future PACLIC meeting."/>
+  <meta property="og:type"        content="website"/>
+  <meta property="og:url"         content="https://paclic2026.github.io/future-meetings.html"/>
+  <meta property="og:title"       content="Future Meetings | PACLIC 40 — Taipei, Taiwan, December 10–12, 2026"/>
+  <meta property="og:description" content="Open call for proposals to host PACLIC in 2027 and 2028. Submit a proposal for a future PACLIC meeting."/>
+  <meta property="og:image"       content="https://paclic2026.github.io/images/taipei-hero.jpg"/>
+  <meta name="twitter:card"        content="summary_large_image"/>
+  <meta name="twitter:title"       content="Future Meetings | PACLIC 40 — Taipei, Taiwan, December 10–12, 2026"/>
+  <meta name="twitter:description" content="Open call for proposals to host PACLIC in 2027 and 2028. Submit a proposal for a future PACLIC meeting."/>
+  <meta name="twitter:image"       content="https://paclic2026.github.io/images/taipei-hero.jpg"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+    /* ── Page typography ─────────────────────────────────────── */
+    #main .card p,
+    #main .card li { font-size: .95rem; color: var(--text-mid); line-height: 1.75; margin: 0; }
+    #main .card p + p { margin-top: 10px; }
+    #main .card p strong { color: var(--text); }
+    #main .card ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 9px; }
+    #main .card li { padding-left: 22px; position: relative; }
+    #main .card li::before { content: ''; position: absolute; left: 4px; top: 10px; width: 6px; height: 6px; background: var(--tw-gold); border-radius: 50%; }
+    #main .card a:not(.btn) { color: var(--link); text-decoration: underline; font-weight: 600; }
+
+    /* ── Hero buttons ──────────────────────────────────────────── */
+    .reg-hero-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+    @media (max-width: 600px) {
+      .reg-hero-btns { flex-direction: column; align-items: center; }
+      .reg-hero-btns .btn { width: 240px; justify-content: center; text-align: center; margin: 0; }
+    }
+
+    /* ── Key facts ─────────────────────────────────────────────── */
+    .inv-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 4px; }
+    .inv-fact { padding: 18px; border-radius: 10px; background: var(--bg-alt); border-top: 3px solid var(--tw-gold); }
+    .inv-fact .big { font-family: 'Source Serif 4', serif; font-size: 1.2rem; font-weight: 700; color: var(--text); }
+    .inv-fact .small { font-size: .88rem; font-weight: 600; color: var(--text); margin-top: 4px; }
+    @media (max-width: 700px) { .inv-facts { grid-template-columns: 1fr; } }
+
+    /* ── Request form ──────────────────────────────────────────── */
+    .inv-form { display: flex; flex-direction: column; gap: 18px; }
+    .inv-field label { display: block; font-size: .9rem; font-weight: 600; color: var(--text); margin-bottom: 6px; }
+    .inv-field .req { color: var(--tw-red); }
+    .inv-field input, .inv-field textarea { width: 100%; padding: 11px 14px; font: inherit; font-size: .95rem; color: var(--text); background: #fff; border: 1.5px solid var(--border); border-radius: 8px; transition: border-color .2s; }
+    .inv-field textarea { resize: vertical; }
+    .inv-field input:focus, .inv-field textarea:focus { outline: none; border-color: var(--tw-gold); box-shadow: 0 0 0 3px rgba(212,146,10,.15); }
+    .inv-field.invalid input, .inv-field.invalid textarea { border-color: var(--tw-red); }
+    .inv-err { display: none; font-size: .84rem; font-weight: 600; color: #9b1c1c; margin-top: 5px; }
+    .inv-field.invalid .inv-err { display: block; }
+    .inv-field small { display: block; font-size: .82rem; color: var(--text-mid); margin-top: 5px; }
+    .inv-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+    .inv-privacy { font-size: .85rem !important; color: var(--text-mid) !important; }
+    .inv-status { padding: 12px 16px; border-radius: 8px; font-size: .92rem; background: #FFF0F0; color: #9b1c1c; border: 1px solid #f3c2c2; }
+    .inv-form .btn { align-self: flex-start; font-size: 1rem; padding: 13px 32px; border: none; }
+    .inv-form .btn[disabled] { opacity: .6; cursor: wait; }
+    .inv-done { padding: 22px; border-radius: 10px; background: var(--tw-gold-pale); border-left: 4px solid var(--tw-gold); }
+    .inv-done h4 { font-size: 1.1rem; color: var(--text); margin-bottom: 8px; }
+
+    /* ── Call-to-action ────────────────────────────────────────── */
+    .reg-cta { text-align: center; }
+    .reg-cta .btn { font-size: 1rem; padding: 14px 34px; }
+    .reg-more { font-size: .9rem; color: var(--text-mid); margin-top: 16px !important; }
+    /* ── Future Meetings form ─────────────────────────────────── */
+    .fm-group { font-family: 'Source Serif 4', serif; font-size: 1.1rem; font-weight: 700; color: var(--text); margin: 14px 0 -4px; padding-top: 18px; border-top: 1px solid var(--border); }
+    .fm-group:first-child { margin-top: 0; padding-top: 0; border-top: none; }
+    .fm-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    @media (max-width: 700px) { .fm-row { grid-template-columns: 1fr; } }
+    .inv-field select { width: 100%; padding: 11px 14px; font: inherit; font-size: .95rem; color: var(--text); background: #fff; border: 1.5px solid var(--border); border-radius: 8px; }
+    .inv-field select:focus { outline: none; border-color: var(--tw-gold); box-shadow: 0 0 0 3px rgba(212,146,10,.15); }
+    .inv-field.invalid select { border-color: var(--tw-red); }
+    .fm-group { display: flex; gap: 14px; align-items: flex-start; }
+    .fm-group > span:last-child { display: block; }
+    .fm-group small { display: block; font-family: 'Inter', system-ui, sans-serif; font-size: .84rem; font-weight: 400; color: var(--text-mid); margin-top: 3px; }
+    .fm-num { flex: 0 0 auto; width: 30px; height: 30px; border-radius: 50%; background: var(--tw-gold); color: #fff; font: 700 .9rem/30px 'Inter', system-ui, sans-serif; text-align: center; margin-top: 1px; }
+    .fm-note { display: block; margin-top: 8px; padding: 10px 12px; font-size: .85rem; line-height: 1.5; color: var(--text); background: #fff8e6; border-left: 3px solid var(--tw-gold); border-radius: 6px; }
+    .fm-info { background: #faf7f0; border: 1px solid var(--border); border-radius: 10px; padding: 14px 18px; font-size: .93rem; line-height: 1.55; }
+    .fm-info p { margin: 0 0 8px; }
+    .fm-info ul { margin: 0; padding-left: 20px; }
+    .fm-info li { margin: 3px 0; }
+    .fm-check label { display: flex; gap: 10px; align-items: flex-start; font-weight: 500; font-size: .92rem; line-height: 1.5; }
+    .fm-check input { width: auto; margin-top: 4px; flex-shrink: 0; }
+  </style>
+</head>
+<body>
+
+  <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- ══════════════════════════════════════ SIDEBAR ══════════ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-inner">
+
+      <div class="sidebar-brand">
+        <div class="brand-emblem">
+          <img src="images/logo-seal.svg" class="plum-svg" alt="PACLIC 40 Seal"/>
+        </div>
+        <div class="brand-info">
+          <div class="brand-name">PACLIC 40</div>
+          <div class="brand-full">Pacific Asia Conference on<br/>Language, Information &amp;<br/>Computation</div>
+        </div>
+      </div>
+
+      <div class="sidebar-rule"></div>
+
+      <nav class="sidebar-nav">
+        <a href="index.html#home" class="nav-link">
+          <span class="nav-icon"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 10L11 3l8 7v8a1 1 0 01-1 1H14v-5H8v5H4a1 1 0 01-1-1z"/></svg></span>
+          <span class="nav-text">Home</span>
+        </a>
+        <a href="program.html" class="nav-link">
+          <span class="nav-icon"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="3" width="16" height="16" rx="2"/><line x1="3" y1="8" x2="19" y2="8"/><line x1="8" y1="3" x2="8" y2="8"/><line x1="14" y1="3" x2="14" y2="8"/><line x1="7" y1="13" x2="15" y2="13"/><line x1="7" y1="17" x2="12" y2="17"/></svg></span>
+          <span class="nav-text">Program</span>
+        </a>
+        <a href="speakers.html" class="nav-link">
+          <span class="nav-icon"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 1a3 3 0 000 6M12 1a3 3 0 010 6"/><path d="M16 17v1a2 2 0 01-2 2H8a2 2 0 01-2-2v-1"/><path d="M12 7v10M9 11l3-4 3 4"/><rect x="10" y="17" width="4" height="3" rx="1"/></svg></span>
+          <span class="nav-text">Invited Speakers</span>
+        </a>
+        <a href="cfp.html" class="nav-link">
+          <span class="nav-icon"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h10a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg></span>
+          <span class="nav-text">Call for Papers</span>
+        </a>
+        <a href="workshop.html" class="nav-link">
+          <span class="nav-icon"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2" y="3" width="18" height="13" rx="2"/><line x1="7" y1="20" x2="15" y2="20"/><line x1="11" y1="16" x2="11" y2="20"/></svg></span>
+          <span class="nav-text">Workshop</span>
+        </a>
+        <a href="registration.html" class="nav-link">
+          <span class="nav-icon"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2" y="5" width="18" height="13" rx="2"/><line x1="2" y1="10" x2="20" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg></span>
+          <span class="nav-text">Registration</span>
+        </a>
+        <a href="invitation.html" class="nav-link">
+          <span class="nav-icon"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 4h14c1.1 0 2 .9 2 2v10c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="20 6 11 12 2 6"/></svg></span>
+          <span class="nav-text">Letter of Invitation</span>
+        </a>
+        <a href="venue.html" class="nav-link">
+          <span class="nav-icon"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M11 2C7.7 2 5 4.7 5 8c0 5.25 6 12 6 12s6-6.75 6-12c0-3.3-2.7-6-6-6z"/><circle cx="11" cy="8" r="2.5"/></svg></span>
+          <span class="nav-text">Venue &amp; Travel</span>
+        </a>
+        <a href="lucky-draw.html" class="nav-link">
+          <span class="nav-icon"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="16" height="4" rx="1"/><path d="M4 12v7a1 1 0 001 1h12a1 1 0 001-1v-7"/><line x1="11" y1="8" x2="11" y2="20"/><path d="M11 8C9 8 7 7 7 5.5S8.2 3 9.5 3C11 3 11 6 11 8z"/><path d="M11 8c2 0 4-1 4-2.5S13.8 3 12.5 3C11 3 11 6 11 8z"/></svg></span>
+          <span class="nav-text">Taiwan Lucky Draw</span>
+        </a>
+        <a href="index.html#committee" class="nav-link">
+          <span class="nav-icon"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 014-4h4a4 4 0 014 4v2"/><circle cx="17" cy="8" r="2.5"/><path d="M21 21v-1.5a2.5 2.5 0 00-2.5-2.5"/></svg></span>
+          <span class="nav-text">Committee</span>
+        </a>
+        <a href="future-meetings.html" class="nav-link active">
+          <span class="nav-icon"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V3"/><path d="M4 4h13l-2.5 4L17 12H4"/></svg></span>
+          <span class="nav-text">Future Meetings</span>
+          <span class="nav-indicator"></span>
+        </a>
+        <a href="index.html#faq" class="nav-link">
+          <span class="nav-icon"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="9"/><path d="M9 8.5a2 2 0 013.5 1.3c0 1.5-2.5 2-2.5 3"/><line x1="11" y1="16" x2="11.01" y2="16"/></svg></span>
+          <span class="nav-text">FAQ</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="taiwan-map-wrap">
+          <svg class="taiwan-map" viewBox="0 0 100 174" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 73,3 C 82,0 90,8 95,18 C 93,25 92,30 92,38 C 88,52 85,62 82,70 C 78,82 74,97 70,112 C 66,122 63,129 60,135 C 55,148 50,163 43,174 C 34,162 23,150 15,140 C 8,130 6,122 8,118 C 9,110 9,100 10,90 C 13,78 16,72 16,68 C 16,62 18,55 21,48 C 26,38 34,28 48,22 C 58,17 66,10 73,3 Z"
+              fill="rgba(254,0,0,0.07)" stroke="rgba(254,0,0,0.45)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+            <circle cx="74" cy="14" r="3.5" fill="#FE0000" stroke="white" stroke-width="1.5"/>
+            <text x="62" y="10" font-size="7" fill="rgba(254,0,0,0.75)" font-family="sans-serif" font-weight="600" text-anchor="end">Taipei</text>
+          </svg>
+        </div>
+        <div class="footer-pin">
+          <svg viewBox="0 0 16 16" fill="currentColor" width="13" height="13"><circle cx="8" cy="6.5" r="3" fill="rgba(196,30,58,0.9)"/><path d="M8 1a5.5 5.5 0 00-5.5 5.5C2.5 10.5 8 15 8 15s5.5-4.5 5.5-7.5A5.5 5.5 0 008 1z" fill="none" stroke="rgba(196,30,58,0.9)" stroke-width="1.5"/></svg>
+          <span>Taipei, Taiwan</span>
+        </div>
+        <div class="footer-dates">December 10–12, 2026</div>
+        <div class="footer-edition">40<sup>th</sup> Edition · Since 1987</div>
+        <div class="footer-email">
+          <a href="mailto:paclic2026@gmail.com">paclic2026@gmail.com</a>
+        </div>
+        <div class="ntu-host-wrap">
+          <img class="ntu-logo-img" src="https://www.ntu.edu.tw/images/icon-logo-header.svg" alt="NTU logo" onerror="this.style.display='none'"/>
+          <div class="ntu-host-text"><strong>Hosted by</strong>National Taiwan University (NTU)</div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ══════════════════════════════════ MAIN CONTENT ══════════ -->
+  <main id="main">
+
+    <!-- Hero -->
+    <div class="cfp-hero" style="text-align:center;padding:64px 40px 40px;border-bottom:2px solid var(--border);">
+      <div class="block-tag" style="display:inline-flex;margin-bottom:18px;">Call for Proposals</div>
+      <h1 style="font-family:'Source Serif 4',serif;font-size:2.6rem;font-weight:700;color:var(--text);margin-bottom:12px;">Future Meetings</h1>
+      <p style="font-size:.95rem;color:var(--text-mid);margin:0 auto 28px;line-height:1.7;">Host PACLIC in 2027 or 2028</p>
+      <div class="reg-hero-btns">
+        <a href="#proposal" class="btn btn-primary">Submit a Proposal</a>
+        <a href="index.html" class="btn btn-outline">&larr; Back to Main Site</a>
+      </div>
+    </div>
+
+    <section style="padding:48px 0 64px;">
+      <div class="container" style="max-width:900px;">
+
+        <div class="card reveal">
+          <div class="card-head">
+            <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M4 20V3"/><path d="M4 4h13l-2.5 4L17 12H4"/></svg>
+            <h2 style="font-size:1.1rem;font-weight:700;">Host PACLIC in 2027 or 2028</h2>
+          </div>
+          <p>We invite proposals to host the Pacific Asia Conference on Language, Information and Computation (PACLIC) in <strong>2027</strong> and <strong>2028</strong>.</p>
+          <p>The PACLIC 40 organizing team collects proposals on this page and passes them to the PACLIC Committee for review.</p>
+        </div>
+
+        <div class="card reveal" id="proposal">
+          <div class="card-head">
+            <svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+            <h2 style="font-size:1.1rem;font-weight:700;">Submit a Proposal for a Future Meeting</h2>
+          </div>
+          <p class="inv-privacy" style="margin-bottom:18px;">Fields marked <span style="color:var(--tw-red);font-weight:700;">*</span> are required. Your answers are saved in a private list and shared only with the PACLIC Committee.</p>
+
+          <form id="invForm" class="inv-form" novalidate>
+            <h3 class="fm-group"><span class="fm-num">1</span><span>Where and when<small>The city you propose and the dates you have in mind.</small></span></h3>
+            <div class="fm-row">
+            <div class="inv-field"><label for="f-city">City <span class="req">*</span></label><input id="f-city" name="city" type="text" maxlength="300" required/></div>
+            <div class="inv-field"><label for="f-country">Country <span class="req">*</span></label><input id="f-country" name="country" type="text" maxlength="300" required/></div>
+            </div>
+            <div class="fm-row">
+            <div class="inv-field"><label for="f-year">Which meeting would you host? <span class="req">*</span></label><select id="f-year" name="year" required><option value="">Select…</option><option>PACLIC 2027</option><option>PACLIC 2028</option></select></div>
+            <div class="inv-field"><label for="f-dates">Preferred dates <span class="req">*</span></label><input id="f-dates" name="dates" type="text" maxlength="300" required placeholder="e.g. December 8–10, 2027"/></div>
+            </div>
+            <h3 class="fm-group"><span class="fm-num">2</span><span>Who is proposing<small>The person we should contact, and the institution behind the bid.</small></span></h3>
+            <div class="fm-row">
+            <div class="inv-field"><label for="f-orgName">Contact person <span class="req">*</span></label><input id="f-orgName" name="orgName" type="text" maxlength="300" required autocomplete="name"/></div>
+            <div class="inv-field"><label for="f-orgTitle">Role at the host institution <span class="req">*</span></label><input id="f-orgTitle" name="orgTitle" type="text" maxlength="300" required/></div>
+            </div>
+            <div class="fm-row">
+            <div class="inv-field"><label for="f-orgInstitution">Host institution <span class="req">*</span></label><input id="f-orgInstitution" name="orgInstitution" type="text" maxlength="300" required autocomplete="organization"/></div>
+            <div class="inv-field"><label for="f-orgEmail">Email <span class="req">*</span></label><input id="f-orgEmail" name="orgEmail" type="email" maxlength="300" required autocomplete="email"/></div>
+            </div>
+            <div class="inv-field"><label for="f-orgPhone">Phone</label><input id="f-orgPhone" name="orgPhone" type="text" maxlength="60" autocomplete="tel"/><small>Optional.</small></div>
+            <div class="inv-field"><label for="f-coOrganizers">Co-organizers or partner institutions</label><textarea id="f-coOrganizers" name="coOrganizers" rows="3" maxlength="1500"></textarea><small>Optional. One per line: name, institution.</small></div>
+            <h3 class="fm-group"><span class="fm-num">3</span><span>Your local team (optional)<small>Fill this in only if you already know who else will be on your team.</small></span></h3>
+            <div class="inv-field"><label for="f-localTeam">Who would be on the local team?</label><textarea id="f-localTeam" name="localTeam" rows="4" maxlength="3000"></textarea><small>Optional. Name the local chair(s) and anyone else involved, and any conferences they have organized before.</small></div>
+            <h3 class="fm-group"><span class="fm-num">4</span><span>Your bid<small>You can present the details in person.</small></span></h3>
+            <div class="fm-info"><p>Prospective hosts will be invited to present their bids at the <strong>business meeting during PACLIC 40</strong> in Taipei (December 10–12, 2026). We will confirm the exact time with you via email.</p><p>In your presentation and proposal, you may want to cover:</p><ul><li>The <strong>venue</strong> and its facilities: rooms, poster space and internet</li><li><strong>Getting there and staying</strong>: airports, visas, hotels and local transport</li><li><strong>Support and budget</strong>: who would help, and what it may cost</li><li><strong>Why your city</strong>: what participants would enjoy</li></ul></div>
+            <div class="inv-field"><label for="f-bidSummary">A short summary of your idea</label><textarea id="f-bidSummary" name="bidSummary" rows="5" maxlength="3000"></textarea><small>Optional. A few sentences are enough for now.</small></div>
+            <div class="inv-field"><label for="f-supportLinks">Links to documents or a draft budget</label><textarea id="f-supportLinks" name="supportLinks" rows="2" maxlength="1000"></textarea><small>Optional. Paste links to Google Drive, Dropbox or similar. Files cannot be uploaded on this form.<span class="fm-note"><strong>Please make sure the PACLIC team can open each link,</strong> or share it with paclic2026@gmail.com.</span></small></div>
+            <div class="inv-field fm-check"><label><input type="checkbox" id="f-consent" name="consent" value="yes" required/> <span>I understand that this proposal, including the contact details above, will be shared with the PACLIC Committee. <span class="req">*</span></span></label></div>
+            <div class="inv-trap" aria-hidden="true"><label>Leave this blank <input type="text" name="hp_leave_blank" tabindex="-1" autocomplete="off"/></label></div>
+
+            <div id="invStatus" class="inv-status" role="status" aria-live="polite" hidden></div>
+            <button type="submit" id="invSubmit" class="btn btn-primary">Submit Proposal</button>
+          </form>
+
+          <div id="invDone" class="inv-done" hidden>
+            <h4>Thank you. Your proposal has been received.</h4>
+            <p>The PACLIC 40 organizing team will pass it to the PACLIC Committee. If we need more information, we will contact you at the email address you provided.</p>
+          </div>
+
+          <p class="reg-more" style="text-align:center;margin-top:20px;">If the form does not work for you, or you would like to send documents, please email your proposal to <a href="mailto:paclic2026@gmail.com">paclic2026@gmail.com</a>.</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════ SHARE BAR ════════════════════════════ -->
+  <div class="share-bar">
+    <div class="share-bar-inner container">
+      <span class="share-label">Spread the word</span>
+      <div class="share-btns">
+        <a class="share-btn share-x" href="#"
+           onclick="window.open('https://twitter.com/intent/tweet?text=PACLIC+40+%E2%80%94+The+40th+Pacific+Asia+Conference+on+Language%2C+Information+and+Computation.+Taipei%2C+Taiwan%2C+Dec+10%E2%80%9312+2026.&url='+encodeURIComponent(location.href),'_blank');return false;" aria-label="Share on X">
+          <svg viewBox="0 0 22 22" fill="currentColor" width="17" height="17"><path d="M17.53 3H20.5L14.2 10.28 21.5 20h-5.9l-4.5-5.88L5.84 20H2.86l6.72-7.69L2.5 3h6.05l4.09 5.34L17.53 3zm-1 15.25h1.64L5.57 4.64H3.82l12.71 13.61z"/></svg>
+          Share on X
+        </a>
+        <a class="share-btn share-li" href="#"
+           onclick="window.open('https://www.linkedin.com/shareArticle?mini=true&url='+encodeURIComponent(location.href)+'&title=PACLIC+40+%E2%80%94+Taipei%2C+Taiwan%2C+December+10%E2%80%9312+2026','_blank');return false;" aria-label="Share on LinkedIn">
+          <svg viewBox="0 0 22 22" fill="currentColor" width="17" height="17"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <a class="share-btn share-fb" href="#"
+           onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href),'_blank');return false;" aria-label="Share on Facebook">
+          <svg viewBox="0 0 22 22" fill="currentColor" width="17" height="17"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          Facebook
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════ SITE FOOTER ══════════════════════════ -->
+  <footer class="site-footer">
+    <div class="footer-grid container">
+      <div class="footer-col">
+        <div class="footer-col-title">PACLIC 40</div>
+        <p>The 40th Pacific Asia Conference on Language, Information and Computation<br/>Taipei, Taiwan &nbsp;·&nbsp; December 10–12, 2026</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Navigation</div>
+        <nav class="footer-nav-links">
+          <a href="index.html#home">Home</a>
+          <a href="program.html">Program</a>
+          <a href="speakers.html">Invited Speakers</a>
+          <a href="cfp.html">Call for Papers</a>
+          <a href="workshop.html">Workshop</a>
+          <a href="registration.html">Registration</a>
+          <a href="invitation.html">Letter of Invitation</a>
+          <a href="venue.html">Venue &amp; Travel</a>
+          <a href="index.html#committee">Committee</a>
+          <a href="index.html#faq">FAQ</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Previous Editions</div>
+        <p class="footer-prev-line">
+          <a href="https://vlsp.org.vn/paclic2025/" target="_blank" rel="noopener">PACLIC 39 (Hanoi, 2025)</a>
+          &nbsp;·&nbsp;
+          <a href="https://sites.google.com/view/paclic38" target="_blank" rel="noopener">PACLIC 38 (Tokyo, 2024)</a>
+          &nbsp;·&nbsp;
+          <a href="https://paclic2023.github.io/" target="_blank" rel="noopener">PACLIC 37 (Hong Kong, 2023)</a>
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <span>© 2026 PACLIC 40 Organising Committee &nbsp;·&nbsp; Graduate Institute of Linguistics, National Taiwan University</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Future-meeting proposals: sent to a private Google Sheet. Nothing is stored in this page's code.
+    // PROPOSAL_ENDPOINT = the Web app URL from future-meetings-handler.gs (paste it between the quotes).
+    var PROPOSAL_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxWZ2mXRCnJUWr9Y1lF-cMej3hV3Fl_NCqdwFopvsoGgoLZFG1EE4qPuBZP2TymSlTL/exec';
+
+    (function () {
+      var form = document.getElementById('invForm');
+      var btn = document.getElementById('invSubmit');
+      var status = document.getElementById('invStatus');
+      var done = document.getElementById('invDone');
+
+      form.addEventListener('input', function (e) { var f = e.target.closest('.inv-field'); if (f) f.classList.remove('invalid'); });
+      form.addEventListener('change', function (e) { var f = e.target.closest('.inv-field'); if (f) f.classList.remove('invalid'); });
+
+      function showError(msg) { status.textContent = msg; status.hidden = false; }
+
+      form.addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        status.hidden = true;
+
+        var bad = null;
+        form.querySelectorAll('.inv-field').forEach(function (f) {
+          var input = f.querySelector('input, textarea, select');
+          if (!input) return;
+          var v = input.type === 'checkbox' ? (input.checked ? 'y' : '') : input.value.trim();
+          var empty = input.required && !v;
+          var wrongEmail = input.type === 'email' && v && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+          var wrongUrl = input.type === 'url' && v && !/^https?:\/\/\S+\.\S+/i.test(v);
+          f.classList.toggle('invalid', empty || wrongEmail || wrongUrl);
+          var err = f.querySelector('.inv-err');
+          if (!err) { err = document.createElement('div'); err.className = 'inv-err'; err.setAttribute('role', 'alert'); f.appendChild(err); }
+          err.textContent = empty ? (input.type === 'checkbox' ? 'Please tick this box to continue.' : 'This field is required.')
+            : wrongEmail ? 'Please enter a valid email address.'
+            : wrongUrl ? 'Please enter a full web address starting with https://' : '';
+          if ((empty || wrongEmail || wrongUrl) && !bad) bad = input;
+        });
+        if (bad) {
+          showError('Please complete the highlighted fields.');
+          bad.focus({ preventScroll: true });
+          bad.closest('.inv-field').scrollIntoView({ behavior: 'smooth', block: 'center' });
+          return;
+        }
+
+        if (!PROPOSAL_ENDPOINT) {
+          showError('The proposal form is not open yet. Please email your proposal to paclic2026@gmail.com.');
+          return;
+        }
+
+        var payload = {};
+        new FormData(form).forEach(function (v, k) { payload[k] = String(v).trim(); });
+        payload.website = payload.hp_leave_blank || ''; delete payload.hp_leave_blank;   // spam trap, same key the sheet script checks
+
+        btn.disabled = true;
+        btn.textContent = 'Sending…';
+        fetch(PROPOSAL_ENDPOINT, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain' },
+          body: JSON.stringify(payload)
+        }).then(function () {
+          form.hidden = true;
+          done.hidden = false;
+          done.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }).catch(function () {
+          btn.disabled = false;
+          btn.textContent = 'Submit Proposal';
+          showError('Sorry, your proposal could not be sent. Please check your connection and try again, or email paclic2026@gmail.com.');
+        });
+      });
+    })();
+  </script>
+  <script src="js/chat-widget.js"></script>
+  <script data-goatcounter="https://paclic40.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
