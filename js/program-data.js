@@ -1,5 +1,5 @@
 window.PACLIC_PROGRAM = {
- "updated": "December 2, 2026",
+ "updated": "December 5, 2026",
  "days": [
   {
    "id": 1,
@@ -764,11 +764,6 @@ window.PACLIC_PROGRAM = {
        "title": "Semantics & Lexical Processing",
        "room": "B113-2",
        "papers": [
-        {
-         "id": "103",
-         "title": "Embodied Source Structure in a 184-Entry Chinese Color-Derived Lexicon: Convergence between Corpus Semantics and Public Visual Prototypes",
-         "authors": "Yufeng WU, Meichun Liu"
-        },
         {
          "id": "238",
          "title": "Conceptualizing hotels as living entities: A comparative analysis of LIVING ORGANISM metaphors in luxury and economy hotel websites in Hong Kong",
