@@ -30,6 +30,7 @@ window.PACLIC_PROGRAM = {
      "room": "Main Auditorium",
      "speaker": "Wei Lu",
      "affiliation": "College of Computing & Data Science, Nanyang Technological University, Singapore",
+     "chair": "Dr. Chu-Ren Huang",
      "talk": "Expansion and Contraction: What It Means to Reason in Language Models",
      "abstract": "Today's language models reason by producing text, which makes a chain of thought a linguistic artifact as much as a computational one. Reasoning in language involves two movements: expansion, which generates and pushes forward, and contraction, which prunes what is wrong and pulls back what has drifted. Contraction in this sense is not the pruning an external search procedure performs over candidate paths; it is something the model has to carry out in the medium it reasons in — as language, in the middle of generation. Expansion on its own can still arrive at a correct answer; what it cannot do is arrive there reliably, or know that it has. My argument is that a model can be far stronger in one movement than in the other, and that some reasoning failures are failures of this balance rather than of knowledge or scale. Small models make the imbalance more visible. Our work shows that training a small model on long reasoning chains often costs it much of its original ability, and that adding more data does not reliably bring that ability back. A large model has the spare capacity to carry an unpruned chain and still land on the right answer; a small one cannot. I will offer an explanation for this, and use it to raise a question I don't think we have answered: whether the two movements are acquired in the same way, or whether contraction has to be learned separately, under conditions we are not currently providing.\n\nThe second movement leaves traces in language. Models hesitate, revise, hedge, and declare a step wrong — recognizable linguistic forms whose functions were described long before they turned up in reasoning traces. Whether a model's use of such a form carries the function it appears to carry is an open question. In practice the question has been sidestepped rather than answered, because the work has been delegated: a verifier decides which paths are wrong, a length budget decides when to stop. I will describe what happens when those decisions are handed back to the model: what it acquires, what it fails to acquire, and what conditions seem to make the difference between the two. If this picture is right, much of what we currently measure as reasoning ability is expansion assessed under borrowed supervision, and the question that belongs at the centre is the harder one: how a model comes to contract on its own."
     },
@@ -80,12 +81,12 @@ window.PACLIC_PROGRAM = {
        "papers": [
         {
          "id": "25",
-         "title": "The Absolutive Case in Tёduray Bato-Bato, President Roxas, Cotabato: A Morphosyntactic Analysis of Nominals and Pronominals",
+         "title": "The Absolutive Case in Tëduray Bato-Bato, President Roxas, Cotabato: A Morphosyntactic Analysis of Nominals and Pronominals",
          "authors": "Jerson Catoto, James Frollan Villanueva, Fairodze Alabat, Joveth Jay Montaña, Geoffrey Marfa"
         },
         {
          "id": "78",
-         "title": "The Consonant System of Maguindanaon Taw sa Laya: A Descriptive Phonetic Analysis",
+         "title": "The Consonant System of Maguindanaon Taw sa Laya: A Descriptive Phonological Sketch",
          "authors": "Bai Donna S. Aliman, Saima S. Maulana, Glyn G. Magbanua, Bainera K. Dalgan, Almira B. Menson, Baisoraya S. Parcon"
         },
         {
@@ -183,7 +184,7 @@ window.PACLIC_PROGRAM = {
       {
        "board": "P1-09",
        "id": "104",
-       "title": "Reconsidering Subjecthood in Korean Case Ellipsis",
+       "title": "Subjecthood and Case Ellipsis in Korean: Evidence from Noncanonical Case Marking Constructions",
        "authors": "Hyeonjoon Park"
       },
       {
@@ -288,7 +289,7 @@ window.PACLIC_PROGRAM = {
        "papers": [
         {
          "id": "100",
-         "title": "Where Language-Specific Artifacts Go Missing: CJK Gaps across Papers, Datasets, and Models",
+         "title": "CJK Representation across arXiv Papers, Hugging Face Datasets, and Models",
          "authors": "Dasol Choi, DongGeon Lee, Dokyoon Yoon, Youngsook Song"
         },
         {
@@ -310,7 +311,7 @@ window.PACLIC_PROGRAM = {
        "papers": [
         {
          "id": "13",
-         "title": "RECONSTRUCTING THE STRONGMAN MYTHOS: A CRITICAL DISCOURSE ANALYSIS OF ALGORITHMIC NARRATIVES, COLLECTIVE MEMORY, AND MEDIA LITERACY IN POST-TRUTH PHILIPPINES",
+         "title": "Reconstructing the Strongman Mythos: A Critical Discourse Analysis of Algorithmic Narratives, Collective Memory, and Media Literacy in Post-Truth Philippines",
          "authors": "Regine Ann Manabat"
         },
         {
@@ -374,6 +375,7 @@ window.PACLIC_PROGRAM = {
      "room": "Main Auditorium",
      "speaker": "Marie-Catherine de Marneffe",
      "affiliation": "UCLouvain, Belgium",
+     "chair": "Dr. Shu-Kai Hsieh",
      "talk": "Understanding label variation through explanations",
      "abstract": "NLP researchers have increasingly acknowledged that humans often diverge in their interpretations of various NLP tasks, and that such variation should be captured if robust language understanding is to be achieved. In this talk, I will focus on analyzing label variation in the Natural Language Inference (NLI) task, in which, assuming the truth of a premise, one judges whether a hypothesis text is true, false, or undetermined. For instance, if one says: \"My friend often travels with a heavy suitcase\", can it be inferred that \"My friend often travels with a light suitcase\"? I will examine the sources of NLI label variation through explanations provided by humans and LLMs, arguing that, in the presence of variation, labels without explanations are not meaningful and that we need better measures to capture similarities of explanations."
     },
@@ -451,17 +453,17 @@ window.PACLIC_PROGRAM = {
         },
         {
          "id": "153",
-         "title": "Base-Rate Geometry and the Limits of Hierarchical Control: Greenberg’s U3 and U4 Diverge for a Single Reason",
+         "title": "Base-Rate Geometry and the Limits of Hierarchical Control: Greenberg’s U3 and U4 under Genealogical and Areal Control",
          "authors": "柔蘋 王"
         },
         {
          "id": "211",
-         "title": "Learning Negative Concord Without Negative Concord: A Filtered-Corpus Study Using GPT-2",
+         "title": "Learning Negative Concord Without Negative Concord: A Filtered-Corpus Training of GPT-2",
          "authors": "Chelsea Sunwoo Yun"
         },
         {
          "id": "281",
-         "title": "When Sound-Alikes Mislead: Detecting Loanwords by Recurring Sound Correspondences",
+         "title": "Learning Segment Correspondences Matters More Than Phonological Features for Loanword Detection",
          "authors": "Tung-Le Pan"
         }
        ]
@@ -528,7 +530,7 @@ window.PACLIC_PROGRAM = {
       {
        "board": "P2-08",
        "id": "181",
-       "title": "An Empirical Study of Pre-SQL Grounding Information for SQL Generation",
+       "title": "GRIPS: An Empirical Study of Pre-SQL Grounding Information for SQL Generation",
        "authors": "Ekata Mitra, Yufei Kliebert, Kamalamalini Nagasundaram, Ameeta Agrawal"
       },
       {
@@ -540,7 +542,7 @@ window.PACLIC_PROGRAM = {
       {
        "board": "P2-10",
        "id": "208",
-       "title": "Multimodal Tsugaru-dialect spoken dialogue corpus with egocentric and exocentric perspectives",
+       "title": "Multimodal Japanese Tsugaru-dialect spoken dialogue corpus with egocentric and exocentric perspectives",
        "authors": "Ryosuke Sakai, Shuting Jiang, Ao Guo, Shinnosuke Takamichi, Tetsuji Ogawa, Ryuichiro Higashinaka"
       },
       {
@@ -576,7 +578,7 @@ window.PACLIC_PROGRAM = {
       {
        "board": "P2-16",
        "id": "278",
-       "title": "KoMoNLI: Evaluating Korean NLI Models on Monotonicity and Negation",
+       "title": "Evaluating Korean NLI Models on Monotonicity and Negation",
        "authors": "Yunseong Choi, Seulkee Park, Jong-Bok Kim, Charmgil Hong"
       },
       {
@@ -588,7 +590,7 @@ window.PACLIC_PROGRAM = {
       {
        "board": "P2-18",
        "id": "294",
-       "title": "TangutLines: An Open Dataset and Benchmark for line-level Tangut OCR",
+       "title": "TangutLines: An Open Dataset and Benchmark for Line-level Tangut OCR",
        "authors": "Chia-Wei Lin, Longyu Zhang, Yue Ji, Tset-Min Vong"
       },
       {
@@ -613,6 +615,7 @@ window.PACLIC_PROGRAM = {
      "room": "Main Auditorium",
      "speaker": "Kathleen Rastle",
      "affiliation": "Royal Holloway, University of London, UK",
+     "chair": "Dr. Marco Marelli",
      "talk": "Learning Morphemes in the Noisy Landscape of Natural Text",
      "abstract": "Most words across languages are formed by combining smaller meaningful units called morphemes. Morpheme knowledge provides a powerful heuristic for vocabulary growth and contributes to the efficiency of skilled reading. However, morphemes in many languages do not stand on their own, so their functions must be inferred from exposure to whole words. I will present findings from corpus linguistics, computational modelling, and behavioural research investigating how English affix morphemes are learned from large-scale text input. Results show that English affixes vary substantially in their frequency, in the ease with which they can be identified as combinatorial units, and in the consistency with which they signal meaning – and that these factors have important consequences for learning and processing. I will further show how the same approach can be applied to writing systems with very different morphologies including Chinese and Arabic. Overall, this work advances understanding of how linguistic knowledge is acquired in noisy, naturalistic environments over the extended timescale of reading acquisition."
     },
@@ -732,7 +735,7 @@ window.PACLIC_PROGRAM = {
         },
         {
          "id": "246",
-         "title": "From Corpus to Dictionary: A Computational Lexicography Framework for Semantic Neologisms in Hong Kong Written Chinese with OntoLex-Lemon",
+         "title": "From corpus to dictionary: Integrating neologism detection, diachronic semantic analysis, and OntoLex-Lemon modelling for Hong Kong written Chinese",
          "authors": "Lian Chen"
         }
        ]
@@ -780,6 +783,7 @@ window.PACLIC_PROGRAM = {
      "room": "Main Auditorium",
      "speaker": "Sanghoun Song",
      "affiliation": "Korea University, South Korea",
+     "chair": "Dr. Huei-ling Lai",
      "talk": "The stochastic parrot speaks only English",
      "abstract": "Despite their remarkable performance, large language models (LLMs) face two primary criticisms. First, they function as \"stochastic parrots,\" generating plausible text through statistical prediction without genuine understanding. Second, their multilingual capabilities remain constrained by English-centric training. This talk connects these concerns through the lens of ambiguity. Because human language is inherently ambiguous, interpreting ambiguous expressions requires sensitivity to syntactic structure, semantic relations, discourse context, and language-specific conventions. Multilingual competence, furthermore, depends on accommodating how distinct languages encode meaning and guide interpretation. Using English as a baseline for comparison, this talk primarily focuses on Korean, while incorporating Japanese data for attachment ambiguity. It examines several key phenomena: attachment ambiguity, scope ambiguity, reflexive binding, and tautological expressions. Comparisons with human judgments reveal recurring mismatches between model behavior and native speaker intuition. Specifically, the evaluated models tend to favor English-like low attachment even in Korean and Japanese, in which speakers typically prefer high attachment in the examined constructions. They also struggle with the context-dependent interpretation of scope, binding, and tautology. These findings suggest that a fluent multilingual generation does not guarantee sensitivity to language-specific preferences. By linking the stochastic-parrot critique to the limitations of English-centric modeling, this talk highlights the critical need for linguistically informed evaluation and language-specific adaptation."
     },
@@ -846,7 +850,7 @@ window.PACLIC_PROGRAM = {
         },
         {
          "id": "134",
-         "title": "Naming Is Not Locating: A Cue-Ablation Case Study of Metalinguistic Knowledge about Taiwan Sign Language in a Vision–Language Model",
+         "title": "Naming Is Not Locating: A Cue-Ablation Case Study of Metalinguistic Judgments about Taiwan Sign Language in Two Vision–Language Models",
          "authors": "Kai-Yang Peng, Pin-Er Chen, Shu-Kai Hsieh"
         },
         {
@@ -905,7 +909,7 @@ window.PACLIC_PROGRAM = {
       {
        "board": "P3-05",
        "id": "139",
-       "title": "Adaptation of LLM-Based Cognitive Behavioral Therapy Counseling to Japanese Clients",
+       "title": "Adapting LLM-Based Cognitive Behavioral Therapy Counseling to Japanese Clients",
        "authors": "Shoichi Takao, Akihiro Tamura, Kohei Kambara, Tsuneo Kato"
       },
       {
@@ -917,7 +921,7 @@ window.PACLIC_PROGRAM = {
       {
        "board": "P3-07",
        "id": "148",
-       "title": "Aware-Hate: Definition- and Annotator-Aware Fusion for Word-Level Hate Speech Detection",
+       "title": "AWARE-HATE: Definition- and Annotator-Aware Fusion for Word-Level Hate Speech Detection",
        "authors": "Yuyan Long, Qizheng Qian, Meng Yang, Keze Wang"
       },
       {
@@ -941,7 +945,7 @@ window.PACLIC_PROGRAM = {
       {
        "board": "P3-11",
        "id": "192",
-       "title": "Distinguishable but Not Independently Controllable: Mechanistic Evidence on Rubric Representations in LLM-Based Automated Essay Scoring",
+       "title": "Inside the Scorer: Mechanistic Evidence on Rubric Control in LLM-Based Automated Essay Scoring from 25 Base Models",
        "authors": "Chungche Huang, Po-Ya Angela Wang, Shu-Kai Hsieh"
       },
       {
@@ -1114,7 +1118,7 @@ window.PACLIC_PROGRAM = {
        "papers": [
         {
          "id": "52",
-         "title": "Fake News Detection in Indic Context: using Retrieval-Augmented Generation and Contrastive Learning Frameworks",
+         "title": "Fake News Detection in the Indic Context Using Retrieval-Augmented Generation and Contrastive Learning Frameworks",
          "authors": "Parth Bramhecha, Smit Deshmukh, Sairaj Bodhale, Adwait Borate, Punam Shinde, Raviraj Joshi"
         },
         {

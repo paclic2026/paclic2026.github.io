@@ -207,6 +207,7 @@
     if (s.kind === 'keynote') {
       return head.replace('id="' + id + '"', 'id="' + id + '"') + '<div class="pg-card" id="p-' + esc(s.kid) + '"><h3><span class="pg-tag">Keynote</span><a class="pg-link" href="speakers.html#' + spkAnchor(s.speaker) + '">' + esc(s.speaker) + '</a></h3>' +
         '<div class="pg-meta">' + esc(s.affiliation) + '</div>' +
+        (s.chair ? '<div class="pg-meta">Session chair: ' + esc(s.chair) + '</div>' : '') +
         (s.talk ? '<div class="pg-talk">' + esc(s.talk) + '</div>' + absButton(s.kid)
           : '<div class="pg-meta"><em>Topic to be announced soon</em></div>') +
         (s.room ? '<div class="pg-meta">' + esc(s.room) + '</div>' : '') + '</div>' + tail;
