@@ -54,19 +54,23 @@
   function typeLabel(t) { return { oral: 'Oral', poster: 'Poster', 'jwllp-oral': 'JWLLP oral', 'jwllp-poster': 'JWLLP poster', keynote: 'Keynote' }[t]; }
 
   /* ── build a flat index of every paper ─────────────────────── */
-  var papers = [], topics = [], kcount = 0;
+  var papers = [], topics = [], kcount = 0, chairs = [];
   DATA.days.forEach(function (d) {
     d.slots.forEach(function (s, si) {
       if (s.kind === 'keynote') {
         s.kid = 'K' + (++kcount);
         papers.push({ id: s.kid, title: 'Keynote: ' + s.speaker + (s.talk ? ' \u2013 ' + s.talk : ''), authors: s.affiliation, type: 'keynote', day: d.id, slot: si,
           start: s.start, end: s.end, room: s.room, session: s.title, extra: s.abstract || '' });
+        if (s.chair) chairs.push({ name: s.chair, aff: s.chairAffiliation || '', day: d.id, start: s.start, end: s.end, room: s.room,
+          what: 'Keynote: ' + s.speaker, go: s.kid });
       }
       (s.sessions || []).forEach(function (se) {
         se.papers.forEach(function (p) {
           papers.push({ id: p.id, title: p.title, authors: p.authors, type: 'oral', day: d.id, slot: si, start: s.start, end: s.end,
             room: se.room, session: SHOW_SESSION_CODES ? 'Session ' + se.code + ': ' + se.title : se.title, code: se.code, topic: 'S:' + se.title });
         });
+        if (se.chair) chairs.push({ name: se.chair, aff: se.chairAffiliation || '', day: d.id, start: s.start, end: s.end, room: se.room,
+          what: SHOW_SESSION_CODES ? 'Session ' + se.code + ': ' + se.title : se.title, sess: se.code });
         if (se.papers.length) topics.push({ key: 'S:' + se.title, label: se.title, group: d.label + ' \u00b7 Oral sessions' });
       });
       (s.posters || []).forEach(function (p) {
@@ -86,7 +90,8 @@
       });
     });
   });
-  papers.forEach(function (p, i) { p.idx = i; });   // position in the program = the order shown on the web
+  papers.forEach(function (p, i) { p.idx = i; });
+  chairs.forEach(function (c) { c.hay = norm(c.name + ' | ' + c.aff); });   // position in the program = the order shown on the web
   var byId = {};
   papers.forEach(function (p) {
     p.hay = norm([showId(p.id) ? p.id : '', p.title, p.authors, p.extra || '', SHOW_BOARDS ? (p.board || '') : '', SHOW_SESSION_CODES ? (p.code || '') : ''].join(' | '));
@@ -163,7 +168,7 @@
       return paperLi({ id: p.id, title: p.title, authors: p.authors }, toks);
     }).join('') + '</ul>' : '<p class="pg-meta">' + esc(se.note || '') +
       (se.link ? ' For details, visit the <a class="pg-link" href="' + esc(se.link.url) + '" target="_blank" rel="noopener">' + esc(se.link.label) + '</a>.' : '') + '</p>';
-    return '<div class="pg-sess"><div class="pg-sess-head"><div class="pg-sess-top"><span class="pg-room">' + esc(se.room) + '</span>' +
+    return '<div class="pg-sess"' + (se.code ? ' id="sess-' + esc(se.code) + '"' : '') + '><div class="pg-sess-head"><div class="pg-sess-top"><span class="pg-room">' + esc(se.room) + '</span>' +
 '</div>' +
       '<h4>' + (SHOW_SESSION_CODES && se.code ? esc(se.code) + ' &middot; ' : '') + esc(se.title) + '</h4>' +
       (se.chair ? '<div class="pg-chair">Session chair: <strong>' + esc(se.chair) + '</strong>' + (se.chairAffiliation ? ' (' + esc(se.chairAffiliation) + ')' : '') + '</div>' : '') +
@@ -257,8 +262,23 @@
       '<button type="button" class="pg-star' + (mineSet[p.id] ? ' on' : '') + '" data-star="' + esc(p.id) + '" aria-label="Add to my schedule" title="Add to my schedule">' + (mineSet[p.id] ? '&#9733;' : '&#9734;') + '</button></div>';
   }
 
+  function chairSearch() {                              // session chairs whose name/affiliation matches the search
+    var q = norm(state.query), toks = tokens();
+    if (!q || /^\d+$/.test(q) || state.topic || (state.type !== 'all' && state.type !== 'oral')) return [];
+    return chairs.filter(function (c) { return toks.every(function (t) { return c.hay.indexOf(t) !== -1; }); });
+  }
+  function chairCard(c, toks) {
+    var d = dayOf(c.day);
+    return '<div class="pg-result pg-chair-result">' +
+      '<div class="pg-ptitle"><span class="pg-tag" style="margin:0 8px 0 0;">Session chair</span>' + highlight(c.name, toks) + '</div>' +
+      (c.aff ? '<div class="pg-pauth">' + highlight(c.aff, toks) + '</div>' : '') +
+      '<div class="pg-where">' + esc(d.label) + ' &middot; ' + esc(d.weekday) + ' ' + esc(d.dateLabel) + ' &middot; ' + c.start + ' &ndash; ' + c.end + ' &middot; ' + esc(c.room) +
+      '<br>Chairs: ' + esc(c.what) + '</div>' +
+      '<button type="button" class="pg-go" ' + (c.go ? 'data-go="' + esc(c.go) + '"' : 'data-gosess="' + esc(c.sess) + '" data-gosessday="' + c.day + '"') + '>Show in program</button></div>';
+  }
+
   function renderResults() {
-    var list = search(), toks = tokens();
+    var list = search(), toks = tokens(), chairHits = chairSearch();
     if (state.topic) {                                  // a topic lives on specific day(s): show those day tabs, grey out the rest
       var counts = {};
       list.forEach(function (p) { counts[p.day] = (counts[p.day] || 0) + 1; });
@@ -269,8 +289,10 @@
     } else daysEl.hidden = true;
     statusEl.hidden = false;
     var tl = ''; topics.forEach(function (t) { if (t.key === state.topic) tl = t.label.split(' \u00b7 ')[0]; });
-    statusEl.textContent = list.length + (list.length === 1 ? ' paper' : ' papers') + (tl ? ' in "' + tl + '"' : '') + (state.query.trim() ? ' matching "' + state.query.trim() + '"' : '');
-    out.innerHTML = list.length ? list.map(function (p) { return resultCard(p, toks); }).join('')
+    statusEl.textContent = (chairHits.length ? chairHits.length + (chairHits.length === 1 ? ' session chair' : ' session chairs') + ' and ' : '') +
+      list.length + (list.length === 1 ? ' paper' : ' papers') + (tl ? ' in "' + tl + '"' : '') + (state.query.trim() ? ' matching "' + state.query.trim() + '"' : '');
+    var chairHtml = chairHits.map(function (c) { return chairCard(c, toks); }).join('');
+    out.innerHTML = (list.length || chairHits.length) ? chairHtml + list.map(function (p) { return resultCard(p, toks); }).join('')
       : '<p class="pg-empty">' + (/^\d+$/.test(state.query.trim()) ? 'No paper with ID ' + esc(state.query.trim()) + ' in the program.' : 'No paper found. Try a different spelling, or just a surname.') + '<br>If you cannot find your paper, please contact <a href="mailto:paclic2026@gmail.com">paclic2026@gmail.com</a>.</p>';
   }
 
@@ -363,6 +385,14 @@
     window.scrollTo(0, y);
   }
 
+  function showSession(code, day) {
+    state.query = ''; state.mine = false; state.type = 'all'; state.topic = ''; state.day = day;
+    document.querySelectorAll('#pgFilters .pg-chip').forEach(function (c) { c.classList.toggle('on', c.getAttribute('data-type') === 'all'); });
+    render();
+    var el = $('sess-' + code);
+    if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.classList.add('pg-hit'); }
+  }
+
   function showInProgram(id) {
     var p = byId[id]; if (!p) return;
     state.query = ''; state.mine = false; state.type = 'all'; state.topic = ''; state.day = p.day;
@@ -409,6 +439,7 @@
     if (t.hasAttribute('data-abs')) { openAbs(t.getAttribute('data-abs'), t); return; }
     if (t.hasAttribute('data-star')) { toggleStar(t.getAttribute('data-star')); return; }
     if (t.hasAttribute('data-go')) { showInProgram(t.getAttribute('data-go')); return; }
+    if (t.hasAttribute('data-gosess')) { showSession(t.getAttribute('data-gosess'), +t.getAttribute('data-gosessday')); return; }
     if (t.hasAttribute('data-day')) { state.day = +t.getAttribute('data-day'); render(); window.scrollTo({ top: 0 }); return; }
     if (t.hasAttribute('data-toggle')) {
       var key = t.getAttribute('data-toggle'), box = out.querySelector('[data-posters="' + key + '"]');
