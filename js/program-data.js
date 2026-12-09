@@ -1,5 +1,5 @@
 window.PACLIC_PROGRAM = {
- "updated": "December 5, 2026",
+ "updated": "December 9, 2026",
  "days": [
   {
    "id": 1,
@@ -145,12 +145,6 @@ window.PACLIC_PROGRAM = {
      "room": "Main Corridor (大走廊)",
      "posters": [
       {
-       "board": "P1-01",
-       "id": "6",
-       "title": "Code-Switching as PF Realization in a Phase-Based Voice/vP System: Evidence from Tagalog–English Verbal Predicates",
-       "authors": "AP Bazar"
-      },
-      {
        "board": "P1-02",
        "id": "8",
        "title": "To Generate or to Encode? Comparing AI Architectures for Graded Vocabulary Assessment",
@@ -173,12 +167,6 @@ window.PACLIC_PROGRAM = {
        "id": "63",
        "title": "Emerging Patterns of Rhotic Variation in Filipino Gen Z Speech: An Acoustic Analysis",
        "authors": "Neil Jefferson Serac, Patricia May Garcia, AP Bazar"
-      },
-      {
-       "board": "P1-06",
-       "id": "84",
-       "title": "On he sematics of \"together, separately\" and \"alone\"",
-       "authors": "Richard Zuber"
       },
       {
        "board": "P1-07",
@@ -421,11 +409,6 @@ window.PACLIC_PROGRAM = {
          "id": "237",
          "title": "An LLM-as-a-Judge Evaluation of LLMs’ Explanations for Interpreting Punchlines/Twist Endings in Narratives",
          "authors": "Jiashi Cheng, Takehito Utsuro"
-        },
-        {
-         "id": "275",
-         "title": "The Discursive Construction of Self, Sentiment, and Suffering: A Discourse Analysis of Identity, Emotion, Relationships, Worldview, and Historical Consciousness in The Diary of Anne Frank",
-         "authors": "Angelica Esparrago, Jessica M. Alcantara, Bernard M. Barruga"
         }
        ]
       },
@@ -751,11 +734,6 @@ window.PACLIC_PROGRAM = {
          "id": "246",
          "title": "From Corpus to Dictionary: A Computational Lexicography Framework for Semantic Neologisms in Hong Kong Written Chinese with OntoLex-Lemon",
          "authors": "Lian Chen"
-        },
-        {
-         "id": "256",
-         "title": "Unlocking Legal Language: Readability, Linguistic Complexity, and Genre Variation in Philippine Legal Documents",
-         "authors": "Bernard Barruga"
         }
        ]
       },
@@ -1134,11 +1112,6 @@ window.PACLIC_PROGRAM = {
        "title": "Misinformation & AI Content Detection",
        "room": "Main Auditorium",
        "papers": [
-        {
-         "id": "38",
-         "title": "High In-Corpus Accuracy, Weak Temporal Transfer: Stress-Testing Chinese AI-Text Detection Across Questions, Domains, and 2026 Benchmarks",
-         "authors": "Yuansen Guo"
-        },
         {
          "id": "52",
          "title": "Fake News Detection in Indic Context: using Retrieval-Augmented Generation and Contrastive Learning Frameworks",
