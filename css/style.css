@@ -328,7 +328,7 @@ strong { font-weight: 700; }
 
 /* Conference is under way: replaces the rings */
 .cd-tabs[hidden], .cd-live-title[hidden], .countdown-wrap[hidden] { display: none; }
-.cd-live { text-align: center; padding: 8px 0 4px; }
+.cd-live { text-align: center; padding: 0 0 4px; margin-top: -8px; }
 .cd-live[hidden] { display: none; }
 .cd-live-badge { display: inline-flex; align-items: center; gap: 9px; padding: 7px 18px; border-radius: 24px; background: var(--tw-red); color: #fff; font-size: .8rem; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; }
 .cd-live-badge[hidden] { display: none; }
@@ -336,6 +336,7 @@ strong { font-weight: 700; }
 @keyframes cdPulse { 0%,100% { box-shadow: 0 0 0 0 rgba(255,255,255,.7); } 50% { box-shadow: 0 0 0 7px rgba(255,255,255,0); } }
 .cd-live-title { font-family: 'Source Serif 4', serif; font-size: 2rem; font-weight: 700; color: var(--text); margin: 18px 0 6px; line-height: 1.25; }
 .cd-live-sub { font-size: 1rem; color: var(--text-mid); margin-bottom: 22px; }
+.cd-live-title[hidden] + .cd-live-sub { margin-top: 24px; }   /* badge sits midway between the heading and this line */
 @media (max-width: 600px) { .cd-live-title { font-size: 1.5rem; } }
 @media (prefers-reduced-motion: reduce) { .cd-live-dot { animation: none; } }
 
