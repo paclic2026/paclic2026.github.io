@@ -1,5 +1,5 @@
 window.PACLIC_PROGRAM = {
- "updated": "December 9, 2026",
+ "updated": "December 10, 2026",
  "days": [
   {
    "id": 1,
@@ -31,6 +31,7 @@ window.PACLIC_PROGRAM = {
      "speaker": "Wei Lu",
      "affiliation": "College of Computing & Data Science, Nanyang Technological University, Singapore",
      "chair": "Dr. Chu-Ren Huang",
+     "chairAffiliation": "The Hong Kong Polytechnic University",
      "talk": "Expansion and Contraction: What It Means to Reason in Language Models",
      "abstract": "Today's language models reason by producing text, which makes a chain of thought a linguistic artifact as much as a computational one. Reasoning in language involves two movements: expansion, which generates and pushes forward, and contraction, which prunes what is wrong and pulls back what has drifted. Contraction in this sense is not the pruning an external search procedure performs over candidate paths; it is something the model has to carry out in the medium it reasons in — as language, in the middle of generation. Expansion on its own can still arrive at a correct answer; what it cannot do is arrive there reliably, or know that it has. My argument is that a model can be far stronger in one movement than in the other, and that some reasoning failures are failures of this balance rather than of knowledge or scale. Small models make the imbalance more visible. Our work shows that training a small model on long reasoning chains often costs it much of its original ability, and that adding more data does not reliably bring that ability back. A large model has the spare capacity to carry an unpruned chain and still land on the right answer; a small one cannot. I will offer an explanation for this, and use it to raise a question I don't think we have answered: whether the two movements are acquired in the same way, or whether contraction has to be learned separately, under conditions we are not currently providing.\n\nThe second movement leaves traces in language. Models hesitate, revise, hedge, and declare a step wrong — recognizable linguistic forms whose functions were described long before they turned up in reasoning traces. Whether a model's use of such a form carries the function it appears to carry is an open question. In practice the question has been sidestepped rather than answered, because the work has been delegated: a verifier decides which paths are wrong, a length budget decides when to stop. I will describe what happens when those decisions are handed back to the model: what it acquires, what it fails to acquire, and what conditions seem to make the difference between the two. If this picture is right, much of what we currently measure as reasoning ability is expansion assessed under borrowed supervision, and the question that belongs at the centre is the harder one: how a model comes to contract on its own."
     },
@@ -72,7 +73,9 @@ window.PACLIC_PROGRAM = {
          "title": "PhoPunct: A Large-Scale Benchmark of Transformer Architectures for Vietnamese Punctuation Restoration",
          "authors": "Khoa D. Nguyen, Thai Bao Huynh, Binh T. Nguyen"
         }
-       ]
+       ],
+       "chair": "Po-Ya Angela Wang",
+       "chairAffiliation": "National Taiwan University"
       },
       {
        "code": "1A",
@@ -99,7 +102,9 @@ window.PACLIC_PROGRAM = {
          "title": "The Verbal Morphology of Maguindanaon–Laya: An Analysis of Morphological Affixation",
          "authors": "Lizziewin Otero, Junzo Vito Hiratsuka, Joveth Jay Montaña, Jerson Catoto, Geoffrey Marfa"
         }
-       ]
+       ],
+       "chair": "Philip Rentillo",
+       "chairAffiliation": "De La Salle University"
       },
       {
        "code": "1B",
@@ -126,7 +131,9 @@ window.PACLIC_PROGRAM = {
          "title": "Prominence-Driven Attraction Without Working Memory? Evaluating GPT Surprisal and Attention in Korean Subject Honorification",
          "authors": "Nayoung Kwon, Seongmin Mun, Gyu-Ho Shin"
         }
-       ]
+       ],
+       "chair": "Po-Heng Chen",
+       "chairAffiliation": "National Taiwan University"
       }
      ]
     },
@@ -280,7 +287,9 @@ window.PACLIC_PROGRAM = {
          "title": "Dissociating Accent Violations in Tokyo Japanese Compounds: Evidence from ERP Components",
          "authors": "Tzu-Yin Chen, Chuyu Huang, Yuki Kobayashi, Aine Ito, Takane Ito, Yuki Hirose"
         }
-       ]
+       ],
+       "chair": "Chenhao Chiu",
+       "chairAffiliation": "National Taiwan University"
       },
       {
        "code": "2A",
@@ -302,7 +311,9 @@ window.PACLIC_PROGRAM = {
          "title": "JFANToM: A Manually Created Theory-of-Mind Benchmark for Japanese Dialogue",
          "authors": "Ayumi Harada, Haruhisa Iseno, Shinnosuke Takamichi, Tetsuji Ogawa, Ryuichiro Higashinaka"
         }
-       ]
+       ],
+       "chair": "Chooi Ling Goh",
+       "chairAffiliation": "The University of Kitakyushu"
       },
       {
        "code": "2B",
@@ -329,7 +340,9 @@ window.PACLIC_PROGRAM = {
          "title": "Gendered Prosody in Taiwan Mandarin: A Sociolinguistic Analysis of Tonal Prominence and Rhythmic Sequences",
          "authors": "Zuzana Pospechova, David Uher"
         }
-       ]
+       ],
+       "chair": "Leah Gustilo",
+       "chairAffiliation": "De La Salle University"
       }
      ]
     },
@@ -376,6 +389,7 @@ window.PACLIC_PROGRAM = {
      "speaker": "Marie-Catherine de Marneffe",
      "affiliation": "UCLouvain, Belgium",
      "chair": "Dr. Shu-Kai Hsieh",
+     "chairAffiliation": "National Taiwan University",
      "talk": "Understanding label variation through explanations",
      "abstract": "NLP researchers have increasingly acknowledged that humans often diverge in their interpretations of various NLP tasks, and that such variation should be captured if robust language understanding is to be achieved. In this talk, I will focus on analyzing label variation in the Natural Language Inference (NLI) task, in which, assuming the truth of a premise, one judges whether a hypothesis text is true, false, or undetermined. For instance, if one says: \"My friend often travels with a heavy suitcase\", can it be inferred that \"My friend often travels with a light suitcase\"? I will examine the sources of NLI label variation through explanations provided by humans and LLMs, arguing that, in the presence of variation, labels without explanations are not meaningful and that we need better measures to capture similarities of explanations."
     },
@@ -412,7 +426,9 @@ window.PACLIC_PROGRAM = {
          "title": "An LLM-as-a-Judge Evaluation of LLMs’ Explanations for Interpreting Punchlines/Twist Endings in Narratives",
          "authors": "Jiashi Cheng, Takehito Utsuro"
         }
-       ]
+       ],
+       "chair": "Hye-Won Choi",
+       "chairAffiliation": "Ewha Womans University"
       },
       {
        "code": "3A",
@@ -439,7 +455,9 @@ window.PACLIC_PROGRAM = {
          "title": "Mapping the particle frames of Ancient Chinese: Statistical extraction and semantic analysis of an elusive discontinuous construction",
          "authors": "Ryan Ka Yau Lai"
         }
-       ]
+       ],
+       "chair": "Yuzuki Tsukagoshi",
+       "chairAffiliation": "The University of Tokyo"
       },
       {
        "code": "3B",
@@ -466,7 +484,9 @@ window.PACLIC_PROGRAM = {
          "title": "Learning Segment Correspondences Matters More Than Phonological Features for Loanword Detection",
          "authors": "Tung-Le Pan"
         }
-       ]
+       ],
+       "chair": "Emmanuele Chersoni",
+       "chairAffiliation": "The Hong Kong Polytechnic University"
       }
      ]
     },
@@ -616,6 +636,7 @@ window.PACLIC_PROGRAM = {
      "speaker": "Kathleen Rastle",
      "affiliation": "Royal Holloway, University of London, UK",
      "chair": "Dr. Marco Marelli",
+     "chairAffiliation": "University of Milano-Bicocca",
      "talk": "Learning Morphemes in the Noisy Landscape of Natural Text",
      "abstract": "Most words across languages are formed by combining smaller meaningful units called morphemes. Morpheme knowledge provides a powerful heuristic for vocabulary growth and contributes to the efficiency of skilled reading. However, morphemes in many languages do not stand on their own, so their functions must be inferred from exposure to whole words. I will present findings from corpus linguistics, computational modelling, and behavioural research investigating how English affix morphemes are learned from large-scale text input. Results show that English affixes vary substantially in their frequency, in the ease with which they can be identified as combinatorial units, and in the consistency with which they signal meaning – and that these factors have important consequences for learning and processing. I will further show how the same approach can be applied to writing systems with very different morphologies including Chinese and Arabic. Overall, this work advances understanding of how linguistic knowledge is acquired in noisy, naturalistic environments over the extended timescale of reading acquisition."
     },
@@ -645,7 +666,9 @@ window.PACLIC_PROGRAM = {
          "title": "ViBSCC: A Vietnamese Online Comment Corpus for Direct and Indirect Body-Shaming Detection",
          "authors": "Nga Thao Nguyen, Ngoc Khanh Tran, Nhung Thi-Hoang Tran, Phuc Dang-Quang Nguyen, Tin Huynh, Ngan Luu-Thuy Ngan"
         }
-       ]
+       ],
+       "chair": "Ryuichiro Higashinaka",
+       "chairAffiliation": "Nagoya University"
       },
       {
        "code": "4A",
@@ -667,7 +690,9 @@ window.PACLIC_PROGRAM = {
          "title": "Morphological and Semantic Analysis of Paiwan: Word Embedding Optimization Strategies in Low-Resource Corpora",
          "authors": "Yi-Kai Lin, Yi-Xiang Wang"
         }
-       ]
+       ],
+       "chair": "Philip Rentillo",
+       "chairAffiliation": "De La Salle University"
       },
       {
        "code": "4B",
@@ -684,7 +709,9 @@ window.PACLIC_PROGRAM = {
          "title": "Learner Error Prediction based on Progression of L2 Vocabulary Proficiency",
          "authors": "Shogo Murakami, Seiji Sugiyama, Tomoyuki Kajiwara, Yuki Arase"
         }
-       ]
+       ],
+       "chair": "Ryo Nagata",
+       "chairAffiliation": "Konan University"
       }
      ]
     },
@@ -721,7 +748,9 @@ window.PACLIC_PROGRAM = {
          "title": "Positioning AI in Academic Writing: Exploring How Undergraduate Students Conceptualise and Use ChatGPT",
          "authors": "Piyumi Udeshinee"
         }
-       ]
+       ],
+       "chair": "Yuichi Ono",
+       "chairAffiliation": "University of Tsukuba"
       },
       {
        "code": "5A",
@@ -738,7 +767,9 @@ window.PACLIC_PROGRAM = {
          "title": "From corpus to dictionary: Integrating neologism detection, diachronic semantic analysis, and OntoLex-Lemon modelling for Hong Kong written Chinese",
          "authors": "Lian Chen"
         }
-       ]
+       ],
+       "chair": "Kanako Komiya",
+       "chairAffiliation": "Tokyo University of Agriculture and Technology"
       },
       {
        "code": "5B",
@@ -755,7 +786,9 @@ window.PACLIC_PROGRAM = {
          "title": "Do Cantonese-Adapted Language Models Better Predict Cantonese Reading? A Cross-Model Eye-Tracking Evaluation",
          "authors": "Ziqi Zhang, Emmanuele Chersoni, Mohammad Momenian"
         }
-       ]
+       ],
+       "chair": "Simona Amenta",
+       "chairAffiliation": "University of Milano-Bicocca"
       }
      ]
     }
@@ -784,6 +817,7 @@ window.PACLIC_PROGRAM = {
      "speaker": "Sanghoun Song",
      "affiliation": "Korea University, South Korea",
      "chair": "Dr. Huei-ling Lai",
+     "chairAffiliation": "National Chengchi University",
      "talk": "The stochastic parrot speaks only English",
      "abstract": "Despite their remarkable performance, large language models (LLMs) face two primary criticisms. First, they function as \"stochastic parrots,\" generating plausible text through statistical prediction without genuine understanding. Second, their multilingual capabilities remain constrained by English-centric training. This talk connects these concerns through the lens of ambiguity. Because human language is inherently ambiguous, interpreting ambiguous expressions requires sensitivity to syntactic structure, semantic relations, discourse context, and language-specific conventions. Multilingual competence, furthermore, depends on accommodating how distinct languages encode meaning and guide interpretation. Using English as a baseline for comparison, this talk primarily focuses on Korean, while incorporating Japanese data for attachment ambiguity. It examines several key phenomena: attachment ambiguity, scope ambiguity, reflexive binding, and tautological expressions. Comparisons with human judgments reveal recurring mismatches between model behavior and native speaker intuition. Specifically, the evaluated models tend to favor English-like low attachment even in Korean and Japanese, in which speakers typically prefer high attachment in the examined constructions. They also struggle with the context-dependent interpretation of scope, binding, and tautology. These findings suggest that a fluent multilingual generation does not guarantee sensitivity to language-specific preferences. By linking the stochastic-parrot critique to the limitations of English-centric modeling, this talk highlights the critical need for linguistically informed evaluation and language-specific adaptation."
     },
@@ -836,7 +870,9 @@ window.PACLIC_PROGRAM = {
          "title": "Do LLM Personality Scores Survive the Choice of Inventory? A 50-Variant Audit",
          "authors": "Jan Argasiński, Karol Przystalski"
         }
-       ]
+       ],
+       "chair": "Wei-Ling Chen",
+       "chairAffiliation": "National Taiwan University"
       },
       {
        "code": "6B",
@@ -863,7 +899,9 @@ window.PACLIC_PROGRAM = {
          "title": "ZuVQA: A Multilingual Benchmark for UML Diagram Understanding in Vision Language Models",
          "authors": "Haruka Tsuchida, Sakura Nemoto, Yuka Miyata, Kimio Kuramitsu"
         }
-       ]
+       ],
+       "chair": "Takahiro Komamizu",
+       "chairAffiliation": "Nagoya University"
       }
      ]
     },
@@ -1072,7 +1110,9 @@ window.PACLIC_PROGRAM = {
          "title": "Evaluating Effects of LLMs in English Subtitling of Japanese Lectures",
          "authors": "Nobuyori Nishimura, Naoki Muto, Futo Kajita, Kazufumi Uchida, Daichi Yamamoto, Takehito Utsuro, Chee Siang Leow, Ryota Nishimura, Hiromitsu Nishizaki"
         }
-       ]
+       ],
+       "chair": "Chooi Ling Goh",
+       "chairAffiliation": "The University of Kitakyushu"
       },
       {
        "code": "7B",
@@ -1094,7 +1134,9 @@ window.PACLIC_PROGRAM = {
          "title": "Structured and Natural Language Data in Continued Pre-Training: Towards Understanding Knowledge Representation and Accessibility in Language Models",
          "authors": "Hia Yamaguchi, Sousuke Hatta, Rikuto Sasaki, Kazuhiro Takeuchi"
         }
-       ]
+       ],
+       "chair": "Leah Gustilo",
+       "chairAffiliation": "De La Salle University"
       }
      ]
     },
@@ -1126,7 +1168,9 @@ window.PACLIC_PROGRAM = {
          "title": "Why Prompted LLMs Fail at Legal Deception Detection: Hidden Representations Encode What Generation Misses",
          "authors": "theekshana Samaradiwakara, Nisansa de Silva, George C. Lobb"
         }
-       ]
+       ],
+       "chair": "Mao-Chang Ku",
+       "chairAffiliation": "National Taiwan University"
       },
       {
        "code": "8A",
@@ -1148,7 +1192,9 @@ window.PACLIC_PROGRAM = {
          "title": "CAST: Contrastive Alignment of Series and Text for Commodity Price Forecasting",
          "authors": "Seonghyun Lee, Heewon Jung, Doohee Chung, Charmgil Hong"
         }
-       ]
+       ],
+       "chair": "Jinghang Gu",
+       "chairAffiliation": "The Hong Kong Polytechnic University"
       },
       {
        "code": "8B",
@@ -1165,7 +1211,9 @@ window.PACLIC_PROGRAM = {
          "title": "LexTopo: A Factorial Audit of Lexical Leakage in Multi-Hop Knowledge Graph Retrieval-Augmented Generation",
          "authors": "Duy Nguyen, Hai Duong, Bac Le"
         }
-       ]
+       ],
+       "chair": "Da-Chen Lian",
+       "chairAffiliation": "National Taiwan University"
       }
      ]
     },

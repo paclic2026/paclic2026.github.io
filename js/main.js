@@ -10,7 +10,7 @@
   const DEADLINES = {
     submission: new Date('2026-08-15T23:59:00-12:00'), // 11:59 PM UTC−12h (Anywhere on Earth)
     earlybird:  new Date('2026-11-20T23:59:00+08:00'), // 11:59 PM Taipei time (UTC+8), per registration site
-    conference: new Date('2026-12-10T09:00:00+08:00'), // 9 AM Taipei time (UTC+8)
+    conference: new Date('2026-12-10T00:00:00+08:00'), // start of Dec 10, Taipei time (UTC+8): shows "Happening now" all of Day 1
     conferenceEnd: new Date('2026-12-12T23:59:59+08:00'), // end of the last day, Taipei time
   };
 
