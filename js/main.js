@@ -83,7 +83,9 @@
     const wrap = document.querySelector('.countdown-wrap');
     const live = document.getElementById('cdLive');
     if (!live) return;
+    const tabs = document.querySelector('.cd-tabs');
     if (wrap) wrap.hidden = on;
+    if (tabs) tabs.hidden = on;   // deadline cards are not needed once the conference has started
     live.hidden = !on;
   }
   function updateLive() {
@@ -98,15 +100,15 @@
     if (ended) {
       if (tag)  tag.textContent = 'Thank You';
       if (head) head.innerHTML = 'PACLIC 40 <span class="accent">has ended</span>';
-      if (title) title.textContent = 'Thank you for joining PACLIC 40!';
+      if (title) { title.textContent = 'Thank you for joining PACLIC 40!'; title.hidden = false; }
       if (sub)   sub.textContent = 'We hope you enjoyed Taipei, December 10\u201312, 2026.';
       if (badge) badge.hidden = true;
       if (small) small.textContent = 'Dec 10\u201312, 2026';
     } else {
       const day = Math.min(3, Math.max(1, new Date(now + 8 * 3600000).getUTCDate() - 9));
       if (tag)  tag.textContent = 'Taipei \u00b7 December 10\u201312, 2026';
-      if (head) head.innerHTML = 'PACLIC 40 is <span class="accent">happening now</span>';
-      if (title) title.textContent = 'Welcome to PACLIC 40!';
+      if (head) head.innerHTML = 'Welcome to <span class="accent">PACLIC 40!</span>';
+      if (title) title.hidden = true;   // the heading above already says "Welcome to PACLIC 40!"
       if (sub)   sub.textContent = 'Day ' + day + ' of 3 \u00b7 ' + DAY_NAMES[day - 1] + ' \u00b7 Taipei, Taiwan';
       if (badge) badge.hidden = false;
       if (small) small.textContent = 'Happening now';
