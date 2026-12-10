@@ -278,11 +278,6 @@ window.PACLIC_PROGRAM = {
          "authors": "Yue Shi Yang"
         },
         {
-         "id": "226",
-         "title": "Music Training Does Not Facilitate Cantonese Lexical Tone Normalization: Evidence from Vocalists and Instrumentalists",
-         "authors": "Yujia Tian, Yanyuan Ye, Ran Tao"
-        },
-        {
          "id": "288",
          "title": "Dissociating Accent Violations in Tokyo Japanese Compounds: Evidence from ERP Components",
          "authors": "Tzu-Yin Chen, Chuyu Huang, Yuki Kobayashi, Aine Ito, Takane Ito, Yuki Hirose"
