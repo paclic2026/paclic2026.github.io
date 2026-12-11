@@ -1,5 +1,5 @@
 window.PACLIC_PROGRAM = {
- "updated": "December 10, 2026",
+ "updated": "December 11, 2026",
  "days": [
   {
    "id": 1,
@@ -316,11 +316,6 @@ window.PACLIC_PROGRAM = {
        "room": "B113-2",
        "papers": [
         {
-         "id": "13",
-         "title": "Reconstructing the Strongman Mythos: A Critical Discourse Analysis of Algorithmic Narratives, Collective Memory, and Media Literacy in Post-Truth Philippines",
-         "authors": "Regine Ann Manabat"
-        },
-        {
          "id": "105",
          "title": "Understanding Interpretation Difficulty in Harmful Online Communication: Insights from Cybercrime Communities",
          "authors": "Tomohiro Okatsu, Naoki Takada, Yin Min Pa Pa, Katsunari Yoshioka, Tatsunori Mori"
@@ -505,12 +500,6 @@ window.PACLIC_PROGRAM = {
        "id": "35",
        "title": "ViNewsCred: A Vietnamese News Credibility Dataset for Fake News Detection",
        "authors": "Nghi Huynh-Xuan Nguyen, Thu Nguyen-Anh Dinh, Tiem Prong-Ma Tou, Trinh Thi-Hue Nguyen, Vy Tran-Phuong Nguyen, Tin Huynh, Ngan Luu-Thuy Ngan"
-      },
-      {
-       "board": "P2-02",
-       "id": "37",
-       "title": "Residual Auditing of Deontic Force in Legal Translation: When Modal-Token Asymmetry Is a Detector Artifact",
-       "authors": "Se Hoon Son, Sungbin Kim"
       },
       {
        "board": "P2-03",
@@ -1028,6 +1017,12 @@ window.PACLIC_PROGRAM = {
        "id": "267",
        "title": "Supporting Counselor Takeover in Text-Based Counseling with Hybrid Dialogue Summaries",
        "authors": "Shuya Uchiyama, Michimasa Inaba"
+      },
+      {
+       "board": "P3-20",
+       "id": "37",
+       "title": "Residual Auditing of Deontic Force in Legal Translation: When Modal-Token Asymmetry Is a Detector Artifact",
+       "authors": "Se Hoon Son, Sungbin Kim"
       }
      ]
     },
