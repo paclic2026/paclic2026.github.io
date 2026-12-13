@@ -1,5 +1,5 @@
 window.PACLIC_PROGRAM = {
- "updated": "December 11, 2026",
+ "updated": "December 13, 2026",
  "days": [
   {
    "id": 1,
@@ -840,11 +840,6 @@ window.PACLIC_PROGRAM = {
          "authors": "Jinal Purohit, Barnali Chetia, Gitraj Suhas Chaudhari"
         },
         {
-         "id": "81",
-         "title": "CARAM: Cost-Adaptive Risk-Aware Monitoring for Ordinal Clinical Reasoning",
-         "authors": "Wei Qin"
-        },
-        {
          "id": "169",
          "title": "NFIB: A Benchmark for Evaluating the Ability of LLMs to Interpret Negation Focus",
          "authors": "Kentaro Kojima, Yoshihide Kato, Shigeki Matsubara"
@@ -995,12 +990,6 @@ window.PACLIC_PROGRAM = {
        "authors": "Yuyi Chang, Haoche Chiu"
       },
       {
-       "board": "P3-16",
-       "id": "240",
-       "title": "Enhancing Sentiment Analysis of Code-Mixed Hinglish Text Using Deep Learning",
-       "authors": "Saquib Warsi, Kamanksha Dubey, Gulam Mazid, Jamal uddin"
-      },
-      {
        "board": "P3-17",
        "id": "245",
        "title": "When Words Arrive Fast and EEG Responses Overlap: Predictive Validation of the N400 Word-Position Effect with Regularized Time-Expanded Deconvolution",
@@ -1109,11 +1098,6 @@ window.PACLIC_PROGRAM = {
        "title": "LLM Safety & Alignment",
        "room": "B113-2",
        "papers": [
-        {
-         "id": "64",
-         "title": "Are There Circular Dependencies in Language Model Constitutions?",
-         "authors": "Robin Young, Felix Winston"
-        },
         {
          "id": "133",
          "title": "Human Disagreement, Language Model Consensus: Cultural Annotation in German and Luxembourgish Social Media",
