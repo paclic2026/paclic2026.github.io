@@ -1,5 +1,5 @@
 window.PACLIC_PROGRAM = {
- "updated": "December 13, 2026",
+ "updated": "December 17, 2026",
  "days": [
   {
    "id": 1,
@@ -982,12 +982,6 @@ window.PACLIC_PROGRAM = {
        "id": "225",
        "title": "An Empirical Study on Abstractive Dialogue Format Summary for Dialogue Handover under High-Load Conditions in Parallel Conversations",
        "authors": "Sanae Yamashita, Shota Mochizuki, Kenya Hoshimure, Jun Baba, Tomonori Kubota, Kohei Ogawa, Ryuichiro Higashinaka"
-      },
-      {
-       "board": "P3-15",
-       "id": "235",
-       "title": "Constraining Generation Rather Than Optimizing It: Template-Guided Strategy Selection for Persona-Consistent Depressive Patient Simulation",
-       "authors": "Yuyi Chang, Haoche Chiu"
       },
       {
        "board": "P3-17",
