@@ -86,14 +86,14 @@ PACLIC 40 features 4 keynote speakers:
 4. Professor Sanghoun Song (Korea University, South Korea) - expertise: computational syntax/semantics, HPSG
 
 --- SECTION: ORGANIZING COMMITTEE | source: https://paclic2026.github.io ---
-General Chair: Okgi Kim, Kyungpook National University, South Korea
+Program Vice-Chair: Okgi Kim, Gyeongkuk National University, South Korea
 Program Co-Chairs:
 - Hanjung Lee, Sungkyunkwan University, South Korea
 - Yu-Yun Chang, National Chengchi University, Taiwan
 Organizing Committee Co-Chairs: Jong-Bok Kim (Kyung Hee University, South Korea), Charlene Lee (National Taiwan University)
 Organizing Committee Member: Shu-Kai Hsieh, National Taiwan University
 Steering Committee: Chu-Ren Huang (Hong Kong Polytechnic University), Jong-Bok Kim (Kyung Hee University), Yasunari Harada (Waseda University), Rachel Edita O. Roxas (University of the Philippines), Shirley N. Dita (De La Salle University), Nguyen Thi Minh Huyen (Vietnam National University)
-Student Organizing Committee (NTU Student Organizers): Tran Cao Bang Trinh, Le Thi Thach Thao, Min-Peng Kuo (all National Taiwan University)
+Student Organizing Committee (NTU Student Organizers): Annamarie Cao-Bang-Trinh Tran, Le Thi Thach Thao, Min-Peng Kuo (all National Taiwan University)
 Local Logistics Team (NTU student helpers): Jia-Wei Chen, Pei-Ju Ke, Hui-Ting Lin, Lang-Ching Yeh, Rong Huang, Guan-Yu Tseng, Yu-Chieh Wang, Chi-Wei Wang, Lim Chunki, Ian Yu, Tsinggan Lau, Cheng-Hsiang Chang, Waiting Xie, Yvonne Huang
 
 --- SECTION: CONFERENCE PROGRAM | source: https://paclic2026.github.io/program.html ---
@@ -299,3 +299,7 @@ FUTURE MEETINGS (hosting PACLIC in 2027 and 2028)
 - The PACLIC 40 organizing team collects the proposals and passes them to the PACLIC Committee. Answers on the form are visible only to the organizing team and the PACLIC Committee.
 - If the form does not work or someone wants to send documents, they can email paclic2026@gmail.com.
 - Deadline and selection timeline: not announced on the website yet. Do not guess; refer people to paclic2026@gmail.com.
+
+PACLIC 40 Best Paper Awards (two co-recipients in each category, selected by the Program Committee):
+- Computational Linguistics: Paper #73 "Trusted Less, Chosen More: A Trust - Preference Inversion in Human vs. LLM Mental-Health Support" (Jinal Purohit, Barnali Chetia, Gitraj Suhas Chaudhari); Paper #292 "PhoPunct: A Large-Scale Benchmark of Transformer Architectures for Vietnamese Punctuation Restoration" (Khoa D. Nguyen, Thai Bao Huynh, Binh T. Nguyen)
+- Descriptive/Theoretical Linguistics: Paper #140 "A Normalized Wiener Index for the Cross-Linguistic Comparison of Dependency Tree Shape" (Masanori Oya); Paper #151 "Finding Out-of-Inventory Sense Candidates in Diachronic Chinese Corpora: A Perturbation-Guided Study of qíng" (Wei-Ling Chen, Shu-Kai Hsieh)
