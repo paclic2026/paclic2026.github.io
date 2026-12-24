@@ -36,7 +36,7 @@
     els.navLinks  = document.querySelectorAll('.nav-link');
     // All nine tracked sections
     els.sections  = document.querySelectorAll(
-      'section#home, section#program, section#speakers, section#cfp, ' +
+      'section#home, section#program, section#highlights, section#speakers, section#cfp, ' +
       'section#registration, section#venue, section#committee, ' +
       'section#faq, section#sponsors'
     );
